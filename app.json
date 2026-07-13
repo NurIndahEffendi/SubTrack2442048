@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "SubTrack",
+    "slug": "SubTrack",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#E6F4FE"
+      },
+      "package": "com.yaya2109.SubTrack"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "79c66dd2-9eb4-49a0-b55b-702293aa9e3d"
+      }
+    }
+  }
+}
